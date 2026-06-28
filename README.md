@@ -50,6 +50,8 @@ Reference Trajectory
 
 ---
 
+[![Watch the Demo](https://img.youtube.com/vi/lg2qaepoEQU/maxresdefault.jpg)](https://www.youtube.com/watch?v=lg2qaepoEQU)
+
 ## Instructions to Run
 
 You can either run in Simulation or on read turtlebot.
